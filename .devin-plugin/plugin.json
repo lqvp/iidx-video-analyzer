@@ -1,0 +1,9 @@
+{
+  "name": "iidx-video-analyzer",
+  "version": "1.0.0",
+  "description": "beatmania IIDX play-video analysis pipeline: parallel HUD, hand-motion, and input-event extraction plus annotated overlay-video rendering.",
+  "author": {
+    "name": "lqvp"
+  },
+  "license": "MIT"
+}
